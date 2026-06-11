@@ -1,0 +1,6 @@
+{
+  "name": "Opinion Essay Writer",
+  "description": "Interactive, step-by-step self-paced learning app for ESL students (CEFR B1) to master writing balanced opinion essays of 250+ words.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
